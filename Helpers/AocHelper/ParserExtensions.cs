@@ -79,7 +79,7 @@ namespace AocHelper
                 return result;
             }
 
-            values = foundValue.Split(delimeter);
+            values = foundValue.Split(delimeter, StringSplitOptions.RemoveEmptyEntries);
 
             return result;
         }
