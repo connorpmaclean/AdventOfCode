@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "AdventOfCode",
+  "classifications": ["Advent of Code"],
+  "identity": "AdventOfCode.Day",
+  "name": "Advent of Code Day",
+  "shortName": "aoc",
+  "sourceName": "Day1",
+  "preferNameDirectory": true
+}

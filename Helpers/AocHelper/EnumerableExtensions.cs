@@ -30,5 +30,21 @@ namespace AocHelper
             dict.Add(key, addValue);
             return addValue;
         }
+
+        public static void PrintMap(this char[,] map, int xLength, int yLength)
+        {
+            for (int y = 0; y < yLength; y++)
+            {
+
+                for (int x = 0; x < xLength; x++)
+                {
+                    Console.Write(map[x, y]);
+                }
+
+                Console.WriteLine();
+            }
+
+            Console.WriteLine();
+        }
     }
 }
